@@ -1,0 +1,47 @@
+# HMI 技能图鉴 · HMI Skill Atlas
+
+> LINJUN 的车载 HMI 技能图鉴：从 HMI Folio 的 287 条设计师与项目记录里精选 10 门核心技能，一屏一门。每门一张原创绘制的 SVG 主视觉、三条方法要点、4 个编辑精选项目，以及按方向去重后的全部相关项目。
+
+- 网站：https://linjunwu985-alt.github.io/hmi-skill-gallery/
+- 源码：https://github.com/linjunwu985-alt/hmi-skill-gallery
+- 内容来源：HMI Folio · 全球车载设计师作品集（2026-12-13 快照）https://linjunwu985-alt.github.io/hmi-folio/
+- 设计语言参考：LINJUN Blog · Cobalt Kinetic Minimalism https://wulinjun007.github.io/linjun-blog/
+- 数据快照：data/source-people.json（287 条记录：251 条独立项目链接、179 位设计师、96 个品牌）
+
+## 浏览方式
+
+- 封面 → 逐门导语 → 10 个全屏技能面板 → 技能地图（全部索引）→ 关于与页脚
+- 每个技能一屏：编号、技能名、英文名、一句主张、说明、三条要点、统计数字、两个行动按钮；右侧为原创主视觉图版与 4 个编辑精选项目
+- 点图版打开大图灯箱：`←` / `→` 切换、`Esc` 关闭
+- 点「全部 N 个相关项目」打开该技能的全部项目列表，可按设计师、品牌或项目名筛选
+- 快捷键：`J` / `K` 切换上一门 / 下一门技能
+- 主题：默认深色，可一键切换浅色（写入 localStorage）
+- 无第三方脚本、无外部字体请求、无追踪
+
+## 10 门技能（相关项目 / 设计师 / 品牌）
+
+1. 仪表 · Instrument Cluster — 68 / 48 / 36
+2. 中控 · Center Display — 145 / 102 / 67
+3. HUD · Head-Up Display — 14 / 13 / 12
+4. 多屏 · Multi-Screen — 69 / 55 / 37
+5. 动效 · Motion & Feedback — 37 / 32 / 27
+6. 设计系统 · Design System — 60 / 46 / 39
+7. 语音 · Voice & Multimodal — 16 / 15 / 13
+8. 辅助驾驶 · Assisted Driving — 28 / 22 / 23
+9. 导航 · Navigation & Map — 28 / 26 / 23
+10. 研究 · Research & Concept — 91 / 77 / 47
+
+## 原创声明
+
+10 张主视觉（assets/art/*.svg，1200×800）均为本站原创绘制，不代表任何品牌实车界面，也不是 AI 生成图片。项目链接、设计师、品牌与项目说明来自 HMI Folio 的公开目录，作品版权归各自权利人所有。
+
+## 文件
+
+- index.html：页面骨架（封面、导语、面板容器、技能地图、弹层、灯箱）
+- assets/css/styles.css：全部样式与主题变量
+- assets/js/data.js：由 scripts/build-data.mjs 生成的数据
+- assets/js/app.js：渲染与交互
+- assets/art/*.svg：10 张原创主视觉
+- assets/fonts/：自托管 Roboto Variable
+- data/source-people.json：HMI Folio 快照
+- scripts/：数据构建与图版生成脚本

@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="设计系统原创插画：图标网格、字阶、色彩令牌与组件状态">
+
+
+<defs>
+  <linearGradient id="p6-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#080b15"/>
+    <stop offset="1" stop-color="#0c1120"/>
+  </linearGradient>
+  <radialGradient id="p6-glow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#fbbf24" stop-opacity="0.32"/>
+    <stop offset="0.55" stop-color="#fbbf24" stop-opacity="0.08"/>
+    <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="p6-glow2" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#6c8bff" stop-opacity="0.26"/>
+    <stop offset="0.6" stop-color="#6c8bff" stop-opacity="0.05"/>
+    <stop offset="1" stop-color="#6c8bff" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="p6-dots" width="30" height="30" patternUnits="userSpaceOnUse">
+    <circle cx="1.2" cy="1.2" r="1.2" fill="#ffffff" opacity="0.075"/>
+  </pattern>
+  <filter id="p6-blur" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="26"/>
+  </filter>
+  <filter id="p6-blur-s" x="-80%" y="-80%" width="260%" height="260%">
+    <feGaussianBlur stdDeviation="10"/>
+  </filter>
+  <filter id="p6-noise" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+  </filter>
+</defs>
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="url(#p6-bg)" />
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="url(#p6-dots)" />
+<ellipse cx="930" cy="220" rx="440" ry="330" fill="url(#p6-glow)"/>
+<ellipse cx="220" cy="660" rx="420" ry="300" fill="url(#p6-glow2)"/>
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#ffffff" opacity="0.035" filter="url(#p6-noise)"/>
+<g opacity="0.55">
+  <path d="M44 62V44H62" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+  <path d="M1156 62V44H1138" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+  <path d="M44 738V756H62" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+  <path d="M1156 738V756H1138" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+</g>
+<g>
+  <circle cx="78" cy="56" r="4" fill="#fbbf24"/>
+  <text x="92" y="60" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11" font-weight="700" fill="#9fb0d8" letter-spacing="2.2">PLATE 06 — DESIGN SYSTEM</text>
+  <text x="1128" y="60" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6f7ea6" letter-spacing="2" text-anchor="end">HMI SKILL ATLAS</text>
+  <text x="78" y="752" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6f7ea6" letter-spacing="1.8">ORIGINAL ILLUSTRATION · 2026</text>
+  <text x="1128" y="752" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11" font-weight="600" fill="#8b9bc4" letter-spacing="1.6" text-anchor="end">06 · 设计系统</text>
+</g>
+<defs>
+  <linearGradient id="p6-card" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0f1729"/><stop offset="1" stop-color="#0a101e"/>
+  </linearGradient>
+  <linearGradient id="p6-btn" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fcd34d"/><stop offset="1" stop-color="#f59e0b"/>
+  </linearGradient>
+</defs>
+
+<!-- A. 图标网格 -->
+<rect x="80" y="104" width="520" height="436" rx="28" fill="url(#p6-card)" stroke="#24345c" stroke-width="1.5"/>
+<text x="108" y="142" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#8398c4" text-anchor="start" letter-spacing="2" opacity="1" >ICON SET · 图标网格</text>
+<text x="572" y="142" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="9.5" font-weight="600" fill="#64789f" text-anchor="end" letter-spacing="1.2" opacity="1" >24px GRID · 2px STROKE</text>
+<g>
+        <rect x="112" y="164" width="105" height="105" rx="26" fill="rgba(255,255,255,0.035)" stroke="#26386a" stroke-width="1.3"/>
+        <g transform="translate(164.5,216.5)" fill="none" stroke="#bfd0f7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-15 1 L0 -14 L15 1 M-10 -2 V14 H10 V-2"/></g>
+      </g><g>
+        <rect x="229" y="164" width="105" height="105" rx="26" fill="rgba(255,255,255,0.035)" stroke="#26386a" stroke-width="1.3"/>
+        <g transform="translate(281.5,216.5)" fill="none" stroke="#bfd0f7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -15 C-8 -15 -13 -9 -13 -2.5 C-13 6 0 15 0 15 C0 15 13 6 13 -2.5 C13 -9 8 -15 0 -15 Z M0 -6 A4 4 0 1 0 0 2 A4 4 0 1 0 0 -6"/></g>
+      </g><g>
+        <rect x="346" y="164" width="105" height="105" rx="26" fill="rgba(251,191,36,0.1)" stroke="rgba(251,191,36,0.55)" stroke-width="1.3"/>
+        <g transform="translate(398.5,216.5)" fill="none" stroke="#fcd34d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-5 9 V-12 L11 -15 V7 M-9 9 A4 4 0 1 0 -1 9 A4 4 0 1 0 -9 9 M7 7 A4 4 0 1 0 15 7 A4 4 0 1 0 7 7"/></g>
+      </g><g>
+        <rect x="463" y="164" width="105" height="105" rx="26" fill="rgba(255,255,255,0.035)" stroke="#26386a" stroke-width="1.3"/>
+        <g transform="translate(515.5,216.5)" fill="none" stroke="#bfd0f7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-8 -14 H8 A4 4 0 0 1 12 -10 V10 A4 4 0 0 1 8 14 H-8 A4 4 0 0 1 -12 10 V-10 A4 4 0 0 1 -8 -14 Z M-2 9 H2"/></g>
+      </g><g>
+        <rect x="112" y="281" width="105" height="105" rx="26" fill="rgba(255,255,255,0.035)" stroke="#26386a" stroke-width="1.3"/>
+        <g transform="translate(164.5,333.5)" fill="none" stroke="#bfd0f7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-8 -14 H-1 A5 5 0 0 1 4 -9 V2 H-8 M-8 2 H11 V10 M-8 -14 V12"/></g>
+      </g><g>
+        <rect x="229" y="281" width="105" height="105" rx="26" fill="rgba(255,255,255,0.035)" stroke="#26386a" stroke-width="1.3"/>
+        <g transform="translate(281.5,333.5)" fill="none" stroke="#bfd0f7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -14 V14 M-12 -7 L12 7 M-12 7 L12 -7 M-4 -10 L0 -14 L4 -10 M-4 10 L0 14 L4 10 M-10 -2 L-12 -7 L-7 -6 M10 2 L12 7 L7 6"/></g>
+      </g><g>
+        <rect x="346" y="281" width="105" height="105" rx="26" fill="rgba(251,191,36,0.1)" stroke="rgba(251,191,36,0.55)" stroke-width="1.3"/>
+        <g transform="translate(398.5,333.5)" fill="none" stroke="#fcd34d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-15 -8 H11 A4 4 0 0 1 15 -4 V4 A4 4 0 0 1 11 8 H-15 A3 3 0 0 1 -18 5 V-5 A3 3 0 0 1 -15 -8 Z M11 0 H14 M-8 -4 L-2 -4 L-4 0 L1 0 L-4 5 L-2 1 L-6 1 Z"/></g>
+      </g><g>
+        <rect x="463" y="281" width="105" height="105" rx="26" fill="rgba(255,255,255,0.035)" stroke="#26386a" stroke-width="1.3"/>
+        <g transform="translate(515.5,333.5)" fill="none" stroke="#bfd0f7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -6 A6 6 0 1 0 0 6 A6 6 0 1 0 0 -6 M0 -14 V-8 M0 8 V14 M-14 0 H-8 M8 0 H14 M-10 -10 L-6 -6 M6 6 L10 10 M-10 10 L-6 6 M6 -6 L10 -10"/></g>
+      </g><g>
+        <rect x="112" y="398" width="105" height="105" rx="26" fill="rgba(255,255,255,0.035)" stroke="#26386a" stroke-width="1.3"/>
+        <g transform="translate(164.5,450.5)" fill="none" stroke="#bfd0f7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-15 -5 H-8 L1 -13 V13 L-8 5 H-15 Z M6 -5 C9 -2 9 2 6 5 M10 -9 C15 -4 15 4 10 9"/></g>
+      </g><g>
+        <rect x="229" y="398" width="105" height="105" rx="26" fill="rgba(255,255,255,0.035)" stroke="#26386a" stroke-width="1.3"/>
+        <g transform="translate(281.5,450.5)" fill="none" stroke="#bfd0f7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-6 -13 V13 L7 3 L-8 -4 L7 -13 L-6 -2"/></g>
+      </g><g>
+        <rect x="346" y="398" width="105" height="105" rx="26" fill="rgba(255,255,255,0.035)" stroke="#26386a" stroke-width="1.3"/>
+        <g transform="translate(398.5,450.5)" fill="none" stroke="#bfd0f7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M-15 5 L-12 -5 C-11 -8 -9 -9 -6 -9 H6 C9 -9 11 -8 12 -5 L15 5 M-15 5 V11 H-9 V8 H9 V11 H15 V5 M-11 0 H11 M-8 5 H-5 M5 5 H8"/></g>
+      </g><g>
+        <rect x="463" y="398" width="105" height="105" rx="26" fill="rgba(255,255,255,0.035)" stroke="#26386a" stroke-width="1.3"/>
+        <g transform="translate(515.5,450.5)" fill="none" stroke="#bfd0f7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -14 L15 12 H-15 Z M0 -2 V5 M0 9 V9.5"/></g>
+      </g>
+<text x="112" y="524" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10" font-weight="500" fill="#6f83b5" text-anchor="start" letter-spacing="1.2" opacity="1" >GRID 24 · STROKE 2 · RADIUS 3 · 统一隐喻优先</text>
+
+<!-- B. 字阶 -->
+<rect x="620" y="104" width="500" height="222" rx="28" fill="url(#p6-card)" stroke="#24345c" stroke-width="1.5"/>
+<text x="648" y="142" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#8398c4" text-anchor="start" letter-spacing="2" opacity="1" >TYPE SCALE · 字阶</text>
+<text x="668" y="258" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="108" font-weight="700" fill="#f2f6ff" text-anchor="start" letter-spacing="-4" opacity="1" >Aa</text>
+<line x1="668" y1="284" x2="778" y2="284" stroke="#31446f" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="820" y="168" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="9.5" font-weight="600" fill="#6f83b5" text-anchor="start" letter-spacing="1.2" opacity="1" >Display / 44</text><text x="1092" y="170" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="26" font-weight="600" fill="#fbbf24" text-anchor="end" letter-spacing="0" opacity="1" >12:48</text><line x1="820" y1="179" x2="1092" y2="179" stroke="#1c2a4a" stroke-width="1" /><text x="820" y="206" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="9.5" font-weight="600" fill="#6f83b5" text-anchor="start" letter-spacing="1.2" opacity="1" >Title / 28</text><text x="1092" y="208" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="19" font-weight="600" fill="#dfe7fb" text-anchor="end" letter-spacing="0" opacity="1" >仪表与中控</text><line x1="820" y1="217" x2="1092" y2="217" stroke="#1c2a4a" stroke-width="1" /><text x="820" y="244" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="9.5" font-weight="600" fill="#6f83b5" text-anchor="start" letter-spacing="1.2" opacity="1" >Body / 16</text><text x="1092" y="246" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="13.5" font-weight="400" fill="#dfe7fb" text-anchor="end" letter-spacing="0" opacity="1" >常用入口放在手指够得到的地方</text><line x1="820" y1="255" x2="1092" y2="255" stroke="#1c2a4a" stroke-width="1" /><text x="820" y="282" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="9.5" font-weight="600" fill="#6f83b5" text-anchor="start" letter-spacing="1.2" opacity="1" >Caption / 12</text><text x="1092" y="284" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="500" fill="#dfe7fb" text-anchor="end" letter-spacing="0" opacity="1" >CAPTION · 说明文字</text><line x1="820" y1="293" x2="1092" y2="293" stroke="#1c2a4a" stroke-width="1" />
+
+<!-- C. 色彩令牌 -->
+<rect x="620" y="342" width="500" height="198" rx="28" fill="url(#p6-card)" stroke="#24345c" stroke-width="1.5"/>
+<text x="648" y="380" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#8398c4" text-anchor="start" letter-spacing="2" opacity="1" >COLOR TOKENS · 色彩</text>
+<rect x="652" y="400" width="54" height="54" rx="16" fill="#2338c9" stroke="rgba(255,255,255,0.18)" stroke-width="1"/><text x="679" y="476" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="500" fill="#8094c4" text-anchor="middle" letter-spacing="0" opacity="1" >#2338C9</text><rect x="726" y="400" width="54" height="54" rx="16" fill="#6c8bff" stroke="rgba(255,255,255,0.18)" stroke-width="1"/><text x="753" y="476" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="500" fill="#8094c4" text-anchor="middle" letter-spacing="0" opacity="1" >#6C8BFF</text><rect x="800" y="400" width="54" height="54" rx="16" fill="#38bdf8" stroke="rgba(255,255,255,0.18)" stroke-width="1"/><text x="827" y="476" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="500" fill="#8094c4" text-anchor="middle" letter-spacing="0" opacity="1" >#38BDF8</text><rect x="874" y="400" width="54" height="54" rx="16" fill="#2dd4bf" stroke="rgba(255,255,255,0.18)" stroke-width="1"/><text x="901" y="476" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="500" fill="#8094c4" text-anchor="middle" letter-spacing="0" opacity="1" >#2DD4BF</text><rect x="948" y="400" width="54" height="54" rx="16" fill="#fbbf24" stroke="rgba(255,255,255,0.18)" stroke-width="1"/><text x="975" y="476" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="500" fill="#8094c4" text-anchor="middle" letter-spacing="0" opacity="1" >#FBBF24</text><rect x="1022" y="400" width="54" height="54" rx="16" fill="#fb7185" stroke="rgba(255,255,255,0.18)" stroke-width="1"/><text x="1049" y="476" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="500" fill="#8094c4" text-anchor="middle" letter-spacing="0" opacity="1" >#FB7185</text>
+<circle cx="657" cy="506" r="4" fill="#2dd4bf" /><text x="668" y="510" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="9" font-weight="600" fill="#93a6d0" text-anchor="start" letter-spacing="1.2" opacity="1" >SUCCESS</text><circle cx="769" cy="506" r="4" fill="#fbbf24" /><text x="780" y="510" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="9" font-weight="600" fill="#93a6d0" text-anchor="start" letter-spacing="1.2" opacity="1" >WARNING</text><circle cx="881" cy="506" r="4" fill="#fb7185" /><text x="892" y="510" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="9" font-weight="600" fill="#93a6d0" text-anchor="start" letter-spacing="1.2" opacity="1" >DANGER</text><circle cx="993" cy="506" r="4" fill="#6c8bff" /><text x="1004" y="510" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="9" font-weight="600" fill="#93a6d0" text-anchor="start" letter-spacing="1.2" opacity="1" >INFO</text>
+
+<!-- D. 组件状态 -->
+<rect x="80" y="556" width="1040" height="150" rx="28" fill="url(#p6-card)" stroke="#24345c" stroke-width="1.5"/>
+<text x="108" y="592" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#8398c4" text-anchor="start" letter-spacing="2" opacity="1" >STATES &amp; SPACING · 组件状态与间距</text>
+<rect x="116" y="615" width="108" height="38" rx="19" fill="#eef3ff" stroke="transparent" stroke-width="1"/><text x="170" y="638.5" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0b1226" text-anchor="middle" letter-spacing="0.2" opacity="1" >Default</text>
+<rect x="238" y="615" width="108" height="38" rx="19" fill="#fbbf24" stroke="transparent" stroke-width="1"/><text x="292" y="638.5" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1c1404" text-anchor="middle" letter-spacing="0.2" opacity="1" >Pressed</text>
+<rect x="358" y="615" width="116" height="38" rx="19" fill="rgba(108,139,255,0.12)" stroke="rgba(108,139,255,0.55)" stroke-width="1.2"/>
+<circle cx="392" cy="634" r="3.6" fill="#9db4ff" opacity="1"/><circle cx="412" cy="634" r="3.6" fill="#9db4ff" opacity="0.75"/><circle cx="432" cy="634" r="3.6" fill="#9db4ff" opacity="0.5"/>
+<rect x="482" y="615" width="112" height="38" rx="19" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/><text x="538" y="638.5" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#5c6b91" text-anchor="middle" letter-spacing="0.2" opacity="1" >Disabled</text>
+<line x1="626" y1="608" x2="626" y2="690" stroke="#1f2d4e" stroke-width="1" />
+<!-- 开关 -->
+<rect x="654" y="617" width="68" height="34" rx="17" fill="rgba(52,211,153,0.16)" stroke="#2dd4bf" stroke-width="1.5"/>
+<circle cx="705" cy="634" r="12" fill="#ecfdf5" />
+<!-- 滑块 -->
+<line x1="750" y1="634" x2="900" y2="634" stroke="#26375f" stroke-width="6" stroke-linecap="round"/>
+<line x1="750" y1="634" x2="838" y2="634" stroke="#fbbf24" stroke-width="6" stroke-linecap="round"/>
+<circle cx="838" cy="634" r="10" fill="#0f1729" stroke="#fbbf24" stroke-width="3"/>
+<line x1="930" y1="608" x2="930" y2="690" stroke="#1f2d4e" stroke-width="1" />
+<!-- 圆角示例 -->
+<rect x="954" y="612" width="42" height="42" rx="8" fill="rgba(251,191,36,0.08)" stroke="rgba(251,191,36,0.5)" stroke-width="1.3"/><rect x="1006" y="612" width="42" height="42" rx="14" fill="rgba(251,191,36,0.08)" stroke="rgba(251,191,36,0.5)" stroke-width="1.3"/><rect x="1058" y="612" width="42" height="42" rx="22" fill="rgba(251,191,36,0.08)" stroke="rgba(251,191,36,0.5)" stroke-width="1.3"/>
+<text x="975" y="678" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="500" fill="#8094c4" text-anchor="middle" letter-spacing="0" opacity="1" >R8</text><text x="1027" y="678" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="500" fill="#8094c4" text-anchor="middle" letter-spacing="0" opacity="1" >R14</text><text x="1079" y="678" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="500" fill="#8094c4" text-anchor="middle" letter-spacing="0" opacity="1" >R22</text>
+<!-- 间距标尺 -->
+<rect x="108" y="668" width="4" height="8" rx="3" fill="rgba(108,139,255,0.65)" /><text x="118" y="680" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="500" fill="#6f83b5" text-anchor="start" letter-spacing="0" opacity="1" >4</text><rect x="152" y="668" width="8" height="8" rx="3" fill="rgba(108,139,255,0.65)" /><text x="166" y="680" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="500" fill="#6f83b5" text-anchor="start" letter-spacing="0" opacity="1" >8</text><rect x="200" y="668" width="12" height="8" rx="3" fill="rgba(108,139,255,0.65)" /><text x="218" y="680" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="500" fill="#6f83b5" text-anchor="start" letter-spacing="0" opacity="1" >12</text><rect x="256" y="668" width="16" height="8" rx="3" fill="rgba(108,139,255,0.65)" /><text x="278" y="680" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="500" fill="#6f83b5" text-anchor="start" letter-spacing="0" opacity="1" >16</text><rect x="320" y="668" width="24" height="8" rx="3" fill="rgba(108,139,255,0.65)" /><text x="350" y="680" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="500" fill="#6f83b5" text-anchor="start" letter-spacing="0" opacity="1" >24</text><rect x="392" y="668" width="32" height="8" rx="3" fill="rgba(108,139,255,0.65)" /><text x="430" y="680" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="500" fill="#6f83b5" text-anchor="start" letter-spacing="0" opacity="1" >32</text>
+<text x="1120" y="592" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="9.5" font-weight="600" fill="#64789f" text-anchor="end" letter-spacing="1.4" opacity="1" >8pt GRID</text>
+
+</svg>

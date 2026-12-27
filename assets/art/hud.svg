@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="HUD 抬头显示原创插画：AR 导航箭头、车速、限速牌与转向卡片">
+
+
+<defs>
+  <linearGradient id="p3-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#050914"/>
+    <stop offset="1" stop-color="#0a1327"/>
+  </linearGradient>
+  <radialGradient id="p3-glow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#38bdf8" stop-opacity="0.32"/>
+    <stop offset="0.55" stop-color="#38bdf8" stop-opacity="0.08"/>
+    <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="p3-glow2" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#6c8bff" stop-opacity="0.26"/>
+    <stop offset="0.6" stop-color="#6c8bff" stop-opacity="0.05"/>
+    <stop offset="1" stop-color="#6c8bff" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="p3-dots" width="30" height="30" patternUnits="userSpaceOnUse">
+    <circle cx="1.2" cy="1.2" r="1.2" fill="#ffffff" opacity="0.075"/>
+  </pattern>
+  <filter id="p3-blur" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="26"/>
+  </filter>
+  <filter id="p3-blur-s" x="-80%" y="-80%" width="260%" height="260%">
+    <feGaussianBlur stdDeviation="10"/>
+  </filter>
+  <filter id="p3-noise" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+  </filter>
+</defs>
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="url(#p3-bg)" />
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="url(#p3-dots)" />
+<ellipse cx="930" cy="220" rx="440" ry="330" fill="url(#p3-glow)"/>
+<ellipse cx="220" cy="660" rx="420" ry="300" fill="url(#p3-glow2)"/>
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#ffffff" opacity="0.035" filter="url(#p3-noise)"/>
+<g opacity="0.55">
+  <path d="M44 62V44H62" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+  <path d="M1156 62V44H1138" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+  <path d="M44 738V756H62" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+  <path d="M1156 738V756H1138" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+</g>
+<g>
+  <circle cx="78" cy="56" r="4" fill="#38bdf8"/>
+  <text x="92" y="60" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11" font-weight="700" fill="#9fb0d8" letter-spacing="2.2">PLATE 03 — HEAD-UP DISPLAY</text>
+  <text x="1128" y="60" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6f7ea6" letter-spacing="2" text-anchor="end">HMI SKILL ATLAS</text>
+  <text x="78" y="752" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6f7ea6" letter-spacing="1.8">ORIGINAL ILLUSTRATION · 2026</text>
+  <text x="1128" y="752" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11" font-weight="600" fill="#8b9bc4" letter-spacing="1.6" text-anchor="end">03 · HUD</text>
+</g>
+<defs>
+  <linearGradient id="p3-sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#040812"/>
+    <stop offset="0.62" stop-color="#0a1734"/>
+    <stop offset="1" stop-color="#122552"/>
+  </linearGradient>
+  <linearGradient id="p3-road" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0c1a38"/>
+    <stop offset="0.45" stop-color="#091326"/>
+    <stop offset="1" stop-color="#060c1a"/>
+  </linearGradient>
+  <linearGradient id="p3-arrow" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#b7e7ff"/>
+    <stop offset="0.5" stop-color="#38bdf8"/>
+    <stop offset="1" stop-color="#4f6cff"/>
+  </linearGradient>
+  <linearGradient id="p3-card" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0c1834"/>
+    <stop offset="1" stop-color="#081126"/>
+  </linearGradient>
+  <radialGradient id="p3-horizon" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#38bdf8" stop-opacity="0.55"/>
+    <stop offset="0.45" stop-color="#2338c9" stop-opacity="0.3"/>
+    <stop offset="1" stop-color="#2338c9" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="p3-vignette" cx="0.5" cy="0.46" r="0.72">
+    <stop offset="0.52" stop-color="#000000" stop-opacity="0"/>
+    <stop offset="1" stop-color="#000000" stop-opacity="0.62"/>
+  </radialGradient>
+  <clipPath id="p3-scene"><rect x="0" y="82" width="1200" height="676" rx="0"/></clipPath>
+</defs>
+
+<g clip-path="url(#p3-scene)">
+  <!-- 夜空与地平线 -->
+  <rect x="0" y="82" width="1200" height="330" fill="url(#p3-sky)"/>
+  <ellipse cx="600" cy="352" rx="560" ry="150" fill="url(#p3-horizon)"/>
+  <ellipse cx="600" cy="340" rx="260" ry="60" fill="url(#p3-horizon)" opacity="0.8"/>
+  <rect x="28" y="318" width="62" height="44" rx="3" fill="#0a1228" stroke="#1c2c52" stroke-width="1"/><rect x="36" y="336" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="48" y="336" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="60" y="336" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="72" y="336" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="96" y="300" width="44" height="62" rx="3" fill="#0a1228" stroke="#1c2c52" stroke-width="1"/><rect x="104" y="328" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="116" y="328" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="128" y="328" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="146" y="326" width="58" height="36" rx="3" fill="#0a1228" stroke="#1c2c52" stroke-width="1"/><rect x="154" y="344" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="166" y="344" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="178" y="344" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="190" y="344" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="212" y="306" width="38" height="56" rx="3" fill="#0a1228" stroke="#1c2c52" stroke-width="1"/><rect x="220" y="314" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="232" y="314" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="220" y="344" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="232" y="344" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="258" y="332" width="70" height="30" rx="3" fill="#0a1228" stroke="#1c2c52" stroke-width="1"/><rect x="266" y="340" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="278" y="340" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="290" y="340" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="302" y="340" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="314" y="340" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="336" y="316" width="44" height="46" rx="3" fill="#0a1228" stroke="#1c2c52" stroke-width="1"/><rect x="344" y="334" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="356" y="334" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="368" y="334" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="388" y="338" width="52" height="24" rx="3" fill="#0a1228" stroke="#1c2c52" stroke-width="1"/><rect x="760" y="334" width="54" height="28" rx="3" fill="#0a1228" stroke="#1c2c52" stroke-width="1"/><rect x="768" y="342" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="780" y="342" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="792" y="342" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="804" y="342" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="822" y="318" width="40" height="44" rx="3" fill="#0a1228" stroke="#1c2c52" stroke-width="1"/><rect x="830" y="346" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="842" y="346" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="854" y="346" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="868" y="302" width="52" height="60" rx="3" fill="#0a1228" stroke="#1c2c52" stroke-width="1"/><rect x="876" y="330" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="888" y="330" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="900" y="330" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="912" y="330" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="928" y="328" width="62" height="34" rx="3" fill="#0a1228" stroke="#1c2c52" stroke-width="1"/><rect x="936" y="336" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="948" y="336" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="960" y="336" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="972" y="336" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="998" y="312" width="40" height="50" rx="3" fill="#0a1228" stroke="#1c2c52" stroke-width="1"/><rect x="1006" y="320" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="1018" y="320" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="1030" y="320" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="1006" y="350" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="1018" y="350" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="1030" y="350" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="1046" y="330" width="54" height="32" rx="3" fill="#0a1228" stroke="#1c2c52" stroke-width="1"/><rect x="1054" y="338" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="1066" y="338" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="1078" y="338" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="1090" y="338" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="1108" y="316" width="64" height="46" rx="3" fill="#0a1228" stroke="#1c2c52" stroke-width="1"/><rect x="1116" y="324" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="1128" y="324" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="1140" y="324" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="1152" y="324" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="1164" y="324" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="1116" y="354" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="1128" y="354" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="1140" y="354" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="1152" y="354" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/><rect x="1164" y="354" width="4" height="4" rx="1" fill="#7dd3fc" opacity="0.35"/>
+  <rect x="0" y="356" width="1200" height="4" fill="#38bdf8" opacity="0.12"/>
+
+  <!-- 路面 -->
+  <polygon points="556,350 644,350 1180,800 20,800" fill="url(#p3-road)"/>
+  <polygon points="556,350 572,350 250,800 20,800" fill="#0b1730" opacity="0.55"/>
+  <polygon points="628,350 644,350 1180,800 950,800" fill="#0b1730" opacity="0.55"/>
+
+  <!-- 车道线 -->
+  <path d="M 552 350 C 480 458 330 620 96 800" fill="none" stroke="#4f6cff" stroke-width="14" opacity="0.2" filter="url(#p3-blur-s)"/>
+  <path d="M 552 350 C 480 458 330 620 96 800" fill="none" stroke="#7fa0ff" stroke-width="4.5" stroke-linecap="round" opacity="0.9"/>
+  <path d="M 648 350 C 720 458 870 620 1104 800" fill="none" stroke="#4f6cff" stroke-width="14" opacity="0.2" filter="url(#p3-blur-s)"/>
+  <path d="M 648 350 C 720 458 870 620 1104 800" fill="none" stroke="#7fa0ff" stroke-width="4.5" stroke-linecap="round" opacity="0.9"/>
+  <line x1="600" y1="372" x2="600" y2="380" stroke="#cfe0ff" stroke-width="3" opacity="0.42" stroke-linecap="round"/><line x1="600" y1="398" x2="600" y2="409" stroke="#cfe0ff" stroke-width="3.5" opacity="0.42" stroke-linecap="round"/><line x1="600" y1="432" x2="600" y2="448" stroke="#cfe0ff" stroke-width="4" opacity="0.42" stroke-linecap="round"/><line x1="600" y1="478" x2="600" y2="500" stroke="#cfe0ff" stroke-width="4.5" opacity="0.42" stroke-linecap="round"/><line x1="600" y1="540" x2="600" y2="572" stroke="#cfe0ff" stroke-width="5" opacity="0.42" stroke-linecap="round"/><line x1="600" y1="624" x2="600" y2="670" stroke="#cfe0ff" stroke-width="5.5" opacity="0.42" stroke-linecap="round"/><line x1="600" y1="736" x2="600" y2="800" stroke="#cfe0ff" stroke-width="6.5" opacity="0.42" stroke-linecap="round"/>
+  <circle cx="548" cy="360" r="1.6" fill="#7dd3fc" opacity="0.25"/><circle cx="652" cy="360" r="1.6" fill="#7dd3fc" opacity="0.25"/><circle cx="457.6" cy="381.2" r="2.12" fill="#7dd3fc" opacity="0.36"/><circle cx="742.4" cy="381.2" r="2.12" fill="#7dd3fc" opacity="0.36"/><circle cx="362.4" cy="432.8" r="2.64" fill="#7dd3fc" opacity="0.47000000000000003"/><circle cx="837.6" cy="432.8" r="2.64" fill="#7dd3fc" opacity="0.47000000000000003"/><circle cx="262.4" cy="514.8" r="3.16" fill="#7dd3fc" opacity="0.5800000000000001"/><circle cx="937.6" cy="514.8" r="3.16" fill="#7dd3fc" opacity="0.5800000000000001"/><circle cx="157.6" cy="627.2" r="3.68" fill="#7dd3fc" opacity="0.6900000000000001"/><circle cx="1042.4" cy="627.2" r="3.68" fill="#7dd3fc" opacity="0.6900000000000001"/><circle cx="48" cy="770" r="4.2" fill="#7dd3fc" opacity="0.8"/><circle cx="1152" cy="770" r="4.2" fill="#7dd3fc" opacity="0.8"/>
+
+  <!-- AR 导航箭头 -->
+  
+    <g transform="translate(600,742) scale(1.05)" opacity="0.95">
+      <path d="M -44 22 L 0 -20 L 44 22 L 44 42 L 0 0 L -44 42 Z" fill="url(#p3-arrow)" opacity="0.55" filter="url(#p3-blur-s)"/>
+      <path d="M -44 22 L 0 -20 L 44 22 L 44 42 L 0 0 L -44 42 Z" fill="url(#p3-arrow)"/>
+    </g>
+    <g transform="translate(600,664) scale(0.84)" opacity="0.86">
+      <path d="M -44 22 L 0 -20 L 44 22 L 44 42 L 0 0 L -44 42 Z" fill="url(#p3-arrow)" opacity="0.55" filter="url(#p3-blur-s)"/>
+      <path d="M -44 22 L 0 -20 L 44 22 L 44 42 L 0 0 L -44 42 Z" fill="url(#p3-arrow)"/>
+    </g>
+    <g transform="translate(600,600) scale(0.66)" opacity="0.74">
+      
+      <path d="M -44 22 L 0 -20 L 44 22 L 44 42 L 0 0 L -44 42 Z" fill="url(#p3-arrow)"/>
+    </g>
+    <g transform="translate(600,550) scale(0.5)" opacity="0.62">
+      
+      <path d="M -44 22 L 0 -20 L 44 22 L 44 42 L 0 0 L -44 42 Z" fill="url(#p3-arrow)"/>
+    </g>
+    <g transform="translate(600,512) scale(0.38)" opacity="0.5">
+      
+      <path d="M -44 22 L 0 -20 L 44 22 L 44 42 L 0 0 L -44 42 Z" fill="url(#p3-arrow)"/>
+    </g>
+    <g transform="translate(600,482) scale(0.28)" opacity="0.4">
+      
+      <path d="M -44 22 L 0 -20 L 44 22 L 44 42 L 0 0 L -44 42 Z" fill="url(#p3-arrow)"/>
+    </g>
+    <g transform="translate(600,460) scale(0.2)" opacity="0.3">
+      
+      <path d="M -44 22 L 0 -20 L 44 22 L 44 42 L 0 0 L -44 42 Z" fill="url(#p3-arrow)"/>
+    </g>
+
+  <!-- 挡风玻璃边缘暗角 -->
+  <rect x="0" y="82" width="1200" height="718" fill="url(#p3-vignette)"/>
+  <path d="M 0 84 H 520 L 240 800 H 0 Z" fill="#ffffff" opacity="0.025"/>
+</g>
+
+<!-- 顶部转向卡片 -->
+<rect x="420" y="104" width="360" height="112" rx="28" fill="rgba(7,13,28,0.84)" stroke="rgba(125,211,252,0.4)" stroke-width="1.5"/>
+<rect x="438" y="122" width="76" height="76" rx="20" fill="rgba(56,189,248,0.14)" stroke="rgba(56,189,248,0.4)" stroke-width="1.2"/>
+<path d="M 464 184 V 158 Q 464 146 476 146 H 494" fill="none" stroke="#9ce5ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 482 132 L 500 146 L 482 160 Z" fill="#9ce5ff"/>
+<text x="534" y="164" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="40" font-weight="700" fill="#f4f9ff" text-anchor="start" letter-spacing="-0.5" opacity="1" >300 m</text>
+<text x="534" y="198" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="17" font-weight="500" fill="#c6d5f5" text-anchor="start" letter-spacing="0" opacity="1" >右转进入 世纪大道</text>
+<g transform="translate(742,140)">
+  <rect x="0" y="0" width="8" height="16" rx="4" fill="#38bdf8" /><rect x="0" y="22" width="8" height="16" rx="4" fill="rgba(125,211,252,0.25)" /><rect x="0" y="44" width="8" height="16" rx="4" fill="rgba(125,211,252,0.25)" />
+</g>
+
+<!-- 车速 -->
+<g>
+  <text x="176" y="602" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="136" font-weight="700" fill="#38bdf8" text-anchor="start" letter-spacing="0" opacity="0.6" filter="url(#p3-blur-s)">62</text>
+  <text x="176" y="602" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="136" font-weight="700" fill="#f6faff" text-anchor="start" letter-spacing="-3" opacity="1" >62</text>
+  <text x="182" y="640" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="22" font-weight="500" fill="#9fb4e0" text-anchor="start" letter-spacing="2" opacity="1" >km/h</text>
+  <rect x="175" y="469" width="150" height="34" rx="17" fill="rgba(56,189,248,0.12)" stroke="rgba(56,189,248,0.42)" stroke-width="1"/><text x="250" y="490.14" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#9ce5ff" text-anchor="middle" letter-spacing="0.8" opacity="1" >ACC · 80 km/h</text>
+  <text x="182" y="692" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6f8fc4" text-anchor="start" letter-spacing="1.8" opacity="1" >LANE KEEP · ACTIVE</text>
+</g>
+
+<!-- 限速牌 -->
+<g transform="translate(922,516)">
+  <circle cx="0" cy="0" r="50" fill="#f4f6fb" stroke="#ef5c5c" stroke-width="11"/>
+  <text x="0" y="16" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="46" font-weight="700" fill="#12141c" text-anchor="middle" letter-spacing="0" opacity="1" >50</text>
+  <text x="0" y="76" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10" font-weight="700" fill="#7f93c4" text-anchor="middle" letter-spacing="2.4" opacity="1" >LIMIT</text>
+</g>
+
+<!-- 角落辅助信息 -->
+<rect x="70" y="119" width="176" height="34" rx="17" fill="rgba(8,14,30,0.72)" stroke="rgba(125,211,252,0.35)" stroke-width="1"/><text x="158" y="139.96" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11" font-weight="600" fill="#9ce5ff" text-anchor="middle" letter-spacing="1.6" opacity="1" >HUD · AR NAV ON</text>
+<rect x="898" y="688" width="204" height="36" rx="18" fill="rgba(8,14,30,0.72)" stroke="rgba(255,255,255,0.16)" stroke-width="1"/><text x="1000" y="710.32" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="12" font-weight="600" fill="#dbe6ff" text-anchor="middle" letter-spacing="0.6" opacity="1" >ETA 09:52 · 1.2 km</text>
+
+</svg>

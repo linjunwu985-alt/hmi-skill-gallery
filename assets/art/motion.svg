@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="动效设计原创插画：缓动曲线、状态反馈开关与关键帧时间线">
+
+
+<defs>
+  <linearGradient id="p5-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#070d17"/>
+    <stop offset="1" stop-color="#0a1424"/>
+  </linearGradient>
+  <radialGradient id="p5-glow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#34d399" stop-opacity="0.32"/>
+    <stop offset="0.55" stop-color="#34d399" stop-opacity="0.08"/>
+    <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="p5-glow2" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#38bdf8" stop-opacity="0.26"/>
+    <stop offset="0.6" stop-color="#38bdf8" stop-opacity="0.05"/>
+    <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="p5-dots" width="30" height="30" patternUnits="userSpaceOnUse">
+    <circle cx="1.2" cy="1.2" r="1.2" fill="#ffffff" opacity="0.075"/>
+  </pattern>
+  <filter id="p5-blur" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="26"/>
+  </filter>
+  <filter id="p5-blur-s" x="-80%" y="-80%" width="260%" height="260%">
+    <feGaussianBlur stdDeviation="10"/>
+  </filter>
+  <filter id="p5-noise" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+  </filter>
+</defs>
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="url(#p5-bg)" />
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="url(#p5-dots)" />
+<ellipse cx="930" cy="220" rx="440" ry="330" fill="url(#p5-glow)"/>
+<ellipse cx="220" cy="660" rx="420" ry="300" fill="url(#p5-glow2)"/>
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#ffffff" opacity="0.035" filter="url(#p5-noise)"/>
+<g opacity="0.55">
+  <path d="M44 62V44H62" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+  <path d="M1156 62V44H1138" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+  <path d="M44 738V756H62" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+  <path d="M1156 738V756H1138" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+</g>
+<g>
+  <circle cx="78" cy="56" r="4" fill="#34d399"/>
+  <text x="92" y="60" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11" font-weight="700" fill="#9fb0d8" letter-spacing="2.2">PLATE 05 — MOTION &amp; FEEDBACK</text>
+  <text x="1128" y="60" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6f7ea6" letter-spacing="2" text-anchor="end">HMI SKILL ATLAS</text>
+  <text x="78" y="752" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6f7ea6" letter-spacing="1.8">ORIGINAL ILLUSTRATION · 2026</text>
+  <text x="1128" y="752" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11" font-weight="600" fill="#8b9bc4" letter-spacing="1.6" text-anchor="end">05 · 动效</text>
+</g>
+<defs>
+  <linearGradient id="p5-curve" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0" stop-color="#2338c9"/>
+    <stop offset="0.5" stop-color="#34d399"/>
+    <stop offset="1" stop-color="#7dd3fc"/>
+  </linearGradient>
+  <linearGradient id="p5-bar1" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#7dd3fc"/>
+  </linearGradient>
+  <linearGradient id="p5-bar2" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#6c8bff"/>
+  </linearGradient>
+  <linearGradient id="p5-bar3" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#6c8bff"/><stop offset="1" stop-color="#34d399"/>
+  </linearGradient>
+  <linearGradient id="p5-bar4" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fbbf24"/><stop offset="1" stop-color="#fb923c"/>
+  </linearGradient>
+  <linearGradient id="p5-card" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0e182c"/><stop offset="1" stop-color="#0a1222"/>
+  </linearGradient>
+  <radialGradient id="p5-ripple" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#34d399" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+<!-- 卡片 A：缓动曲线 -->
+<rect x="80" y="104" width="470" height="328" rx="28" fill="url(#p5-card)" stroke="#24345c" stroke-width="1.5"/>
+<text x="108" y="142" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#8398c4" text-anchor="start" letter-spacing="2" opacity="1" >EASING CURVE · 缓动曲线</text>
+<line x1="130" y1="176" x2="130" y2="380" stroke="#1d2c4f" stroke-width="1" opacity="0.9"/><line x1="177.5" y1="176" x2="177.5" y2="380" stroke="#1d2c4f" stroke-width="1" opacity="0.45"/><line x1="225" y1="176" x2="225" y2="380" stroke="#1d2c4f" stroke-width="1" opacity="0.45"/><line x1="272.5" y1="176" x2="272.5" y2="380" stroke="#1d2c4f" stroke-width="1" opacity="0.45"/><line x1="320" y1="176" x2="320" y2="380" stroke="#1d2c4f" stroke-width="1" opacity="0.9"/><line x1="367.5" y1="176" x2="367.5" y2="380" stroke="#1d2c4f" stroke-width="1" opacity="0.45"/><line x1="415" y1="176" x2="415" y2="380" stroke="#1d2c4f" stroke-width="1" opacity="0.45"/><line x1="462.5" y1="176" x2="462.5" y2="380" stroke="#1d2c4f" stroke-width="1" opacity="0.45"/><line x1="510" y1="176" x2="510" y2="380" stroke="#1d2c4f" stroke-width="1" opacity="0.9"/><line x1="130" y1="176" x2="510" y2="176" stroke="#1d2c4f" stroke-width="1" opacity="0.9"/><line x1="130" y1="216.8" x2="510" y2="216.8" stroke="#1d2c4f" stroke-width="1" opacity="0.45"/><line x1="130" y1="257.6" x2="510" y2="257.6" stroke="#1d2c4f" stroke-width="1" opacity="0.45"/><line x1="130" y1="298.4" x2="510" y2="298.4" stroke="#1d2c4f" stroke-width="1" opacity="0.45"/><line x1="130" y1="339.2" x2="510" y2="339.2" stroke="#1d2c4f" stroke-width="1" opacity="0.45"/><line x1="130" y1="380" x2="510" y2="380" stroke="#1d2c4f" stroke-width="1" opacity="0.9"/>
+<line x1="130" y1="380" x2="510" y2="380" stroke="#3d5288" stroke-width="1.5"/>
+<line x1="130" y1="176" x2="130" y2="380" stroke="#3d5288" stroke-width="1.5"/>
+
+<line x1="130" y1="380" x2="213.6" y2="176" stroke="#6d81b0" stroke-width="1.4" stroke-dasharray="4 5"/>
+<line x1="510" y1="176" x2="266.8" y2="176" stroke="#6d81b0" stroke-width="1.4" stroke-dasharray="4 5"/>
+<circle cx="213.6" cy="176" r="5.5" fill="#0e182c" stroke="#38bdf8" stroke-width="2"/>
+<circle cx="266.8" cy="176" r="5.5" fill="#0e182c" stroke="#fbbf24" stroke-width="2"/>
+<path d="M 130 380 C 213.6 176 266.8 176 510 176" fill="none" stroke="url(#p5-curve)" stroke-width="18" stroke-linecap="round" opacity="0.25" filter="url(#p5-blur-s)"/>
+<path d="M 130 380 C 213.6 176 266.8 176 510 176" fill="none" stroke="url(#p5-curve)" stroke-width="5" stroke-linecap="round"/>
+<line x1="260" y1="198" x2="260" y2="380" stroke="#9fb6dd" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.6"/>
+<line x1="130" y1="198" x2="260" y2="198" stroke="#9fb6dd" stroke-width="1.2" stroke-dasharray="3 5" opacity="0.6"/>
+<circle cx="260" cy="198" r="13" fill="rgba(52,211,153,0.2)" /><circle cx="260" cy="198" r="6" fill="#eafff6" stroke="#34d399" stroke-width="3"/>
+<text x="130" y="402" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="500" fill="#7f93c4" text-anchor="start" letter-spacing="0" opacity="1" >0 ms</text>
+<text x="510" y="402" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="500" fill="#7f93c4" text-anchor="end" letter-spacing="0" opacity="1" >320 ms</text>
+<text x="108" y="420" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#a9c0e6" text-anchor="start" letter-spacing="0" opacity="1" >cubic-bezier(0.22, 1, 0.36, 1) · 320ms</text>
+
+<!-- 卡片 B：状态反馈 -->
+<rect x="580" y="104" width="540" height="328" rx="28" fill="url(#p5-card)" stroke="#24345c" stroke-width="1.5"/>
+<text x="608" y="142" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#8398c4" text-anchor="start" letter-spacing="2" opacity="1" >FEEDBACK · 状态反馈</text>
+<circle cx="850" cy="262" r="150" fill="url(#p5-ripple)"/>
+<circle cx="850" cy="262" r="128" fill="none" stroke="#34d399" stroke-width="1.2" opacity="0.12" stroke-dasharray="none"/><circle cx="850" cy="262" r="102" fill="none" stroke="#34d399" stroke-width="1.8" opacity="0.22" stroke-dasharray="2 7"/><circle cx="850" cy="262" r="78" fill="none" stroke="#34d399" stroke-width="1.8" opacity="0.32" stroke-dasharray="none"/><circle cx="850" cy="262" r="56" fill="none" stroke="#34d399" stroke-width="1.8" opacity="0.42000000000000004" stroke-dasharray="2 7"/>
+<!-- 开关 -->
+<rect x="766" y="224" width="168" height="76" rx="38" fill="rgba(52,211,153,0.14)" stroke="#34d399" stroke-width="2"/>
+<circle cx="820" cy="262" r="30" fill="#34d399" opacity="0.16"/>
+<circle cx="846" cy="262" r="30" fill="#34d399" opacity="0.32"/>
+<circle cx="896" cy="262" r="30" fill="#ecfdf5" stroke="#34d399" stroke-width="2"/>
+<text x="792" y="267" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="15" font-weight="700" fill="#a7f3d0" text-anchor="start" letter-spacing="1.5" opacity="1" >ON</text>
+
+<rect x="612" y="360" width="476" height="9" rx="4.5" fill="rgba(255,255,255,0.05)"/><rect x="612" y="360" width="130" height="9" rx="4.5" fill="url(#p5-bar1)" opacity="1"/><circle cx="612" cy="364.5" r="6" fill="none" stroke="#34d399" stroke-width="1.6" opacity="0.8"/><rect x="612" y="380" width="476" height="9" rx="4.5" fill="rgba(255,255,255,0.05)"/><rect x="648" y="380" width="170" height="9" rx="4.5" fill="url(#p5-bar1)" opacity="0.78"/><circle cx="648" cy="384.5" r="6" fill="none" stroke="#34d399" stroke-width="1.6" opacity="0.6000000000000001"/><rect x="612" y="400" width="476" height="9" rx="4.5" fill="rgba(255,255,255,0.05)"/><rect x="684" y="400" width="210" height="9" rx="4.5" fill="url(#p5-bar1)" opacity="0.56"/><circle cx="684" cy="404.5" r="6" fill="none" stroke="#34d399" stroke-width="1.6" opacity="0.4"/>
+<text x="1088" y="346" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="9.5" font-weight="600" fill="#6f83b5" text-anchor="end" letter-spacing="1.4" opacity="1" >STAGGER 40ms</text>
+
+<!-- 卡片 C：关键帧时间线 -->
+<rect x="80" y="456" width="1040" height="244" rx="28" fill="url(#p5-card)" stroke="#24345c" stroke-width="1.5"/>
+<text x="108" y="494" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#8398c4" text-anchor="start" letter-spacing="2" opacity="1" >KEYFRAMES · 时间线</text>
+<rect x="981" y="477" width="118" height="26" rx="13" fill="rgba(52,211,153,0.1)" stroke="rgba(52,211,153,0.38)" stroke-width="1"/><text x="1040" y="493.6" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10" font-weight="600" fill="#9ff0d6" text-anchor="middle" letter-spacing="0.8" opacity="1" >60 FPS · 240ms</text>
+
+<rect x="210" y="516" width="870" height="170" rx="14" fill="rgba(255,255,255,0.02)"/>
+
+    <text x="108" y="544" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11" font-weight="700" fill="#95a9d2" text-anchor="start" letter-spacing="1.8" opacity="1" >PRESS</text>
+    <line x1="210" y1="540" x2="1080" y2="540" stroke="#1f2e50" stroke-width="1.5" />
+    <rect x="260" y="533" width="64" height="14" rx="7" fill="url(#p5-bar1)" opacity="0.9"/>
+    <rect x="260" y="528" width="64" height="24" rx="12" fill="url(#p5-bar1)" opacity="0.16"/>
+    <rect x="254" y="534" width="12" height="12" rx="2.5" transform="rotate(45 260 540)" fill="#eaf2ff" stroke="rgba(10,16,30,0.9)" stroke-width="1.5"/><rect x="318" y="534" width="12" height="12" rx="2.5" transform="rotate(45 324 540)" fill="#eaf2ff" stroke="rgba(10,16,30,0.9)" stroke-width="1.5"/>
+    <text x="108" y="588" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11" font-weight="700" fill="#95a9d2" text-anchor="start" letter-spacing="1.8" opacity="1" >RIPPLE</text>
+    <line x1="210" y1="584" x2="1080" y2="584" stroke="#1f2e50" stroke-width="1.5" />
+    <rect x="308" y="577" width="292" height="14" rx="7" fill="url(#p5-bar2)" opacity="0.9"/>
+    <rect x="308" y="572" width="292" height="24" rx="12" fill="url(#p5-bar2)" opacity="0.16"/>
+    <rect x="302" y="578" width="12" height="12" rx="2.5" transform="rotate(45 308 584)" fill="#eaf2ff" stroke="rgba(10,16,30,0.9)" stroke-width="1.5"/><rect x="594" y="578" width="12" height="12" rx="2.5" transform="rotate(45 600 584)" fill="#eaf2ff" stroke="rgba(10,16,30,0.9)" stroke-width="1.5"/>
+    <text x="108" y="632" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11" font-weight="700" fill="#95a9d2" text-anchor="start" letter-spacing="1.8" opacity="1" >SLIDE</text>
+    <line x1="210" y1="628" x2="1080" y2="628" stroke="#1f2e50" stroke-width="1.5" />
+    <rect x="392" y="621" width="330" height="14" rx="7" fill="url(#p5-bar3)" opacity="0.9"/>
+    <rect x="392" y="616" width="330" height="24" rx="12" fill="url(#p5-bar3)" opacity="0.16"/>
+    <rect x="386" y="622" width="12" height="12" rx="2.5" transform="rotate(45 392 628)" fill="#eaf2ff" stroke="rgba(10,16,30,0.9)" stroke-width="1.5"/><rect x="716" y="622" width="12" height="12" rx="2.5" transform="rotate(45 722 628)" fill="#eaf2ff" stroke="rgba(10,16,30,0.9)" stroke-width="1.5"/>
+    <text x="108" y="676" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11" font-weight="700" fill="#95a9d2" text-anchor="start" letter-spacing="1.8" opacity="1" >SETTLE</text>
+    <line x1="210" y1="672" x2="1080" y2="672" stroke="#1f2e50" stroke-width="1.5" />
+    <rect x="526" y="665" width="196" height="14" rx="7" fill="url(#p5-bar4)" opacity="0.9"/>
+    <rect x="526" y="660" width="196" height="24" rx="12" fill="url(#p5-bar4)" opacity="0.16"/>
+    <rect x="520" y="666" width="12" height="12" rx="2.5" transform="rotate(45 526 672)" fill="#eaf2ff" stroke="rgba(10,16,30,0.9)" stroke-width="1.5"/><rect x="716" y="666" width="12" height="12" rx="2.5" transform="rotate(45 722 672)" fill="#eaf2ff" stroke="rgba(10,16,30,0.9)" stroke-width="1.5"/>
+
+<circle cx="356" cy="584" r="5" fill="none" stroke="#38bdf8" stroke-width="1.4" opacity="0.5"/><circle cx="392" cy="584" r="7.4" fill="none" stroke="#38bdf8" stroke-width="1.4" opacity="0.4"/><circle cx="428" cy="584" r="9.8" fill="none" stroke="#38bdf8" stroke-width="1.4" opacity="0.3"/><circle cx="464" cy="584" r="12.2" fill="none" stroke="#38bdf8" stroke-width="1.4" opacity="0.19999999999999996"/>
+
+<line x1="640" y1="510" x2="640" y2="692" stroke="#f472b6" stroke-width="8" opacity="0.2" filter="url(#p5-blur-s)"/>
+<line x1="640" y1="510" x2="640" y2="692" stroke="#f472b6" stroke-width="2"/>
+<path d="M 632 510 H 648 L 640 522 Z" fill="#f472b6" />
+<rect x="602" y="689" width="76" height="22" rx="11" fill="rgba(244,114,182,0.16)" stroke="rgba(244,114,182,0.5)" stroke-width="1"/><text x="640" y="703.6" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10" font-weight="600" fill="#ffc4e3" text-anchor="middle" letter-spacing="0.4" opacity="1" >240 ms</text>
+<text x="210" y="700" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10" font-weight="500" fill="#6f83b5" text-anchor="start" letter-spacing="0" opacity="1" >0 ms</text>
+<text x="1080" y="700" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10" font-weight="500" fill="#6f83b5" text-anchor="end" letter-spacing="0" opacity="1" >800 ms</text>
+
+</svg>

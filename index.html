@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>HMI 技能图鉴 · 十门手艺，一屏一门 — LINJUN</title>
+  <meta name="description" content="HMI 技能图鉴（HMI Skill Atlas）：从 HMI Folio 的 287 条设计师与项目记录里精选 10 门车载 HMI 技能，一屏一门，每门一张原创主视觉与真实项目参考。">
+  <meta name="author" content="LINJUN">
+  <meta name="theme-color" content="#090a0e">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:title" content="HMI 技能图鉴 · 十门手艺，一屏一门">
+  <meta property="og:description" content="10 门车载 HMI 技能，一屏只看一门。10 张原创主视觉图版，251 条来自 HMI Folio 的公开项目链接。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://linjunwu985-alt.github.io/hmi-skill-gallery/">
+  <meta property="og:image" content="https://linjunwu985-alt.github.io/hmi-skill-gallery/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HMI 技能图鉴 · 十门手艺，一屏一门">
+  <meta name="twitter:description" content="10 门车载 HMI 技能，一屏只看一门。10 张原创主视觉图版，真实项目参考来自 HMI Folio。">
+  <meta name="twitter:image" content="https://linjunwu985-alt.github.io/hmi-skill-gallery/og-cover.jpg">
+  <link rel="canonical" href="https://linjunwu985-alt.github.io/hmi-skill-gallery/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/roboto-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/art/cluster.svg" as="image" fetchpriority="high">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var saved = localStorage.getItem('hmi-skill-gallery-theme');
+        if (saved === 'light' || saved === 'dark') root.dataset.theme = saved;
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#tour">跳到主要内容</a>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="brand" href="#top" aria-label="LINJUN HMI 技能图鉴 · 回到封面">
+        <span class="brand__mark" aria-hidden="true">L<i>.</i></span>
+        <span class="brand__text">LINJUN</span>
+        <span class="brand__divider" aria-hidden="true"></span>
+        <span class="brand__sub">HMI 技能图鉴</span>
+      </a>
+
+      <nav class="nav__menu" id="navMenu" aria-label="主导航">
+        <span class="nav__pill" id="navPill" aria-hidden="true"></span>
+        <a class="nav__item" href="#top" data-nav="top">封面</a>
+        <a class="nav__item" href="#tour" data-nav="tour">逐门浏览</a>
+        <a class="nav__item" href="#index" data-nav="index">技能地图</a>
+        <a class="nav__item nav__item--ext" href="https://linjunwu985-alt.github.io/hmi-folio/" target="_blank" rel="noopener">
+          HMI Folio
+          <svg class="icon icon--xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
+      </nav>
+
+      <div class="nav__right">
+        <span class="nav__progress" id="navProgress" aria-live="polite"><b>00</b><i>/</i>10</span>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="切换浅色主题" title="切换浅色 / 深色主题">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.2 14.8A8.5 8.5 0 0 1 9.2 3.8a8.5 8.5 0 1 0 11 11Z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="ruler" id="ruler" aria-label="页面进度"></nav>
+
+  <main id="main">
+    <!-- 封面 -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow hero__anim hero__anim--1"><i class="eyebrow__dot" aria-hidden="true"></i>HMI Skill Atlas · 10 Skills</p>
+          <h1 class="hero__anim hero__anim--2" id="heroTitle">十门手艺，<br><span class="hero__grad">一屏一门。</span></h1>
+          <p class="hero__desc hero__anim hero__anim--3">从 HMI Folio 的 287 条设计师与项目记录里，挑出 10 门车载 HMI 核心技能。每一屏只看一门：先看一张原创主视觉，再带走方法要点与真实项目参考。</p>
+          <div class="hero__actions hero__anim hero__anim--4">
+            <a class="btn btn--primary" href="#tour"><span>开始浏览</span><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+            <a class="btn btn--ghost" href="#index"><span>查看技能地图</span><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <p class="hero__meta hero__anim hero__anim--5"><span><b>10</b> 门技能</span><i aria-hidden="true"></i><span><b>10</b> 张原创图版</span><i aria-hidden="true"></i><span><b>251</b> 条项目链接</span><i aria-hidden="true"></i><span><b>0</b> 第三方追踪</span></p>
+        </div>
+
+        <div class="hero__stage" aria-hidden="true">
+          <div class="deck">
+            <figure class="deck__card deck__card--back deck__card--l">
+              <span class="deck__chrome"><i></i><i></i><i></i><span>center-display.svg</span></span>
+              <img src="assets/art/center-display.svg" alt="" width="1200" height="800" decoding="async">
+            </figure>
+            <figure class="deck__card deck__card--back deck__card--r">
+              <span class="deck__chrome"><i></i><i></i><i></i><span>hud.svg</span></span>
+              <img src="assets/art/hud.svg" alt="" width="1200" height="800" decoding="async">
+            </figure>
+            <figure class="deck__card deck__card--front">
+              <span class="deck__chrome"><i></i><i></i><i></i><span>cluster.svg</span></span>
+              <img src="assets/art/cluster.svg" alt="" width="1200" height="800" fetchpriority="high" decoding="async">
+            </figure>
+          </div>
+          <p class="hero__caption"><span>Featured</span>Plate 01 · 仪表 INSTRUMENT CLUSTER</p>
+        </div>
+      </div>
+      <a class="hero__cue" href="#tour" aria-label="向下滚动，开始逐门浏览"><span>向下滚动</span><i aria-hidden="true"></i></a>
+    </section>
+
+    <!-- 逐门导语 -->
+    <section class="tour-intro" id="tour" aria-labelledby="tourTitle">
+      <div class="wrap tour-intro__inner">
+        <div class="tour-intro__copy reveal">
+          <p class="eyebrow"><i class="eyebrow__dot" aria-hidden="true"></i>The Tour · 逐门浏览</p>
+          <h2 class="tour-intro__title" id="tourTitle">向下滚，<span>一次只看一门。</span></h2>
+        </div>
+        <div class="tour-intro__side reveal" style="--d:90ms">
+          <p>10 门 HMI 技能，按一屏一门排开。每门配一张原创绘制的主视觉图版、三条方法要点，以及 4 个来自 HMI Folio 的真实项目。</p>
+          <p class="tour-intro__hint"><kbd>J</kbd><kbd>K</kbd><span>切换上一门 / 下一门 · 点图片看大图</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 门技能：一屏一门（由 app.js 渲染） -->
+    <div id="panels"></div>
+
+    <!-- 技能地图 -->
+    <section class="index" id="index" aria-labelledby="indexTitle">
+      <div class="wrap">
+        <div class="index__head">
+          <div class="reveal">
+            <p class="eyebrow"><i class="eyebrow__dot" aria-hidden="true"></i>Skill Map · 技能地图</p>
+            <h2 class="index__title" id="indexTitle">十门手艺，<br><span>一眼看完。</span></h2>
+          </div>
+          <p class="index__desc reveal" style="--d:90ms">想先看哪一门，就从这里跳过去。<br>点右侧箭头，展开这一门的全部相关项目。</p>
+        </div>
+        <ol class="index__list" id="indexList"></ol>
+
+        <div class="about reveal">
+          <div class="about__copy">
+            <p class="eyebrow"><i class="eyebrow__dot" aria-hidden="true"></i>About · 关于这份图鉴</p>
+            <h2 class="about__title">先看一张图，<span>再去看真的作品。</span></h2>
+            <p>图鉴里的 10 张主视觉全部为本站原创绘制，不代表任何品牌实车界面；技能要点是编辑整理的学习线索。每门技能下列出的项目、设计师与说明来自 <a href="https://linjunwu985-alt.github.io/hmi-folio/" target="_blank" rel="noopener">HMI Folio</a> 的公开目录，点击可直达原作者页面，作品版权归各自权利人所有。</p>
+          </div>
+          <div class="about__stats">
+            <div><b>10</b><span>门 HMI 技能</span></div>
+            <div><b>10</b><span>张原创图版</span></div>
+            <div><b>251</b><span>条项目链接</span></div>
+            <div><b>179</b><span>位设计师</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="footer" id="footer">
+    <div class="wrap footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="#top" aria-label="LINJUN HMI 技能图鉴 · 回到封面">
+            <span class="brand__mark" aria-hidden="true">L<i>.</i></span>
+            <span class="brand__text">LINJUN</span>
+          </a>
+          <p>十门手艺，一屏一门。<br>用原创图版，安静地看懂车载 HMI。</p>
+        </div>
+        <div class="footer__cols">
+          <div class="footer__col">
+            <h3>浏览</h3>
+            <a href="#top">封面</a>
+            <a href="#tour">逐门浏览</a>
+            <a href="#index">技能地图</a>
+          </div>
+          <div class="footer__col">
+            <h3>来源</h3>
+            <a href="https://linjunwu985-alt.github.io/hmi-folio/" target="_blank" rel="noopener">HMI Folio 内容来源 <span aria-hidden="true">↗</span></a>
+            <a href="https://wulinjun007.github.io/linjun-blog/" target="_blank" rel="noopener">LINJUN Blog 设计语言 <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="footer__col">
+            <h3>项目</h3>
+            <a href="https://github.com/linjunwu985-alt/hmi-skill-gallery" target="_blank" rel="noopener">GitHub 源码 <span aria-hidden="true">↗</span></a>
+            <a href="https://linjunwu985-alt.github.io/hmi-skill-gallery/">本页永久地址</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 LINJUN · HMI 技能图鉴</span>
+        <span>原创图版 · 无第三方追踪 · <kbd>J</kbd><kbd>K</kbd> 切换技能</span>
+      </div>
+      <div class="footer__wordmark" aria-hidden="true">LINJUN<i>.</i></div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="回到顶部">
+    <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <!-- 相关项目弹层 -->
+  <dialog class="sheet" id="projectDialog" aria-labelledby="sheetTitle">
+    <div class="sheet__head">
+      <div class="sheet__heading">
+        <p class="sheet__kicker" id="sheetKicker"></p>
+        <h2 class="sheet__title" id="sheetTitle"></h2>
+        <p class="sheet__meta" id="sheetMeta"></p>
+      </div>
+      <button class="icon-btn sheet__close" id="sheetClose" type="button" aria-label="关闭">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="sheet__toolbar">
+      <label class="sheet__search">
+        <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        <input id="sheetSearch" type="search" autocomplete="off" placeholder="筛选设计师、品牌或项目名" aria-label="筛选相关项目">
+        <span class="sheet__count" id="sheetCount"></span>
+      </label>
+    </div>
+    <div class="sheet__body" id="sheetBody" tabindex="-1"></div>
+    <div class="sheet__foot" id="sheetFoot"></div>
+  </dialog>
+
+  <!-- 图版大图 -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+    <div class="lightbox__panel">
+      <button class="icon-btn lightbox__close" type="button" data-lightbox-close aria-label="关闭大图">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <figure class="lightbox__figure">
+        <img id="lightboxImg" src="" alt="">
+      </figure>
+      <div class="lightbox__bar">
+        <div class="lightbox__info">
+          <b id="lightboxTitle"></b>
+          <span id="lightboxDesc"></span>
+        </div>
+        <div class="lightbox__controls">
+          <button class="lb-btn" id="lightboxPrev" type="button" aria-label="上一张"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg><span>上一张</span></button>
+          <span class="lightbox__count" id="lightboxCount"></span>
+          <button class="lb-btn" id="lightboxNext" type="button" aria-label="下一张"><span>下一张</span><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

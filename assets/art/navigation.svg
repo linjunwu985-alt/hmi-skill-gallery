@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="车载导航原创插画：地图路线、转向卡片、ETA 与补能规划">
+
+
+<defs>
+  <linearGradient id="p9-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#060d17"/>
+    <stop offset="1" stop-color="#0a1622"/>
+  </linearGradient>
+  <radialGradient id="p9-glow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#4ade80" stop-opacity="0.32"/>
+    <stop offset="0.55" stop-color="#4ade80" stop-opacity="0.08"/>
+    <stop offset="1" stop-color="#4ade80" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="p9-glow2" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#38bdf8" stop-opacity="0.26"/>
+    <stop offset="0.6" stop-color="#38bdf8" stop-opacity="0.05"/>
+    <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="p9-dots" width="30" height="30" patternUnits="userSpaceOnUse">
+    <circle cx="1.2" cy="1.2" r="1.2" fill="#ffffff" opacity="0.075"/>
+  </pattern>
+  <filter id="p9-blur" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="26"/>
+  </filter>
+  <filter id="p9-blur-s" x="-80%" y="-80%" width="260%" height="260%">
+    <feGaussianBlur stdDeviation="10"/>
+  </filter>
+  <filter id="p9-noise" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+  </filter>
+</defs>
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="url(#p9-bg)" />
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="url(#p9-dots)" />
+<ellipse cx="930" cy="220" rx="440" ry="330" fill="url(#p9-glow)"/>
+<ellipse cx="220" cy="660" rx="420" ry="300" fill="url(#p9-glow2)"/>
+<rect x="0" y="0" width="1200" height="800" rx="0" fill="#ffffff" opacity="0.035" filter="url(#p9-noise)"/>
+<g opacity="0.55">
+  <path d="M44 62V44H62" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+  <path d="M1156 62V44H1138" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+  <path d="M44 738V756H62" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+  <path d="M1156 738V756H1138" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+</g>
+<g>
+  <circle cx="78" cy="56" r="4" fill="#4ade80"/>
+  <text x="92" y="60" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11" font-weight="700" fill="#9fb0d8" letter-spacing="2.2">PLATE 09 — NAVIGATION &amp; MAP</text>
+  <text x="1128" y="60" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6f7ea6" letter-spacing="2" text-anchor="end">HMI SKILL ATLAS</text>
+  <text x="78" y="752" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#6f7ea6" letter-spacing="1.8">ORIGINAL ILLUSTRATION · 2026</text>
+  <text x="1128" y="752" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11" font-weight="600" fill="#8b9bc4" letter-spacing="1.6" text-anchor="end">09 · 导航</text>
+</g>
+<defs>
+  <linearGradient id="p9-map" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0b1a35"/><stop offset="1" stop-color="#081124"/>
+  </linearGradient>
+  <linearGradient id="p9-route" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0" stop-color="#4ade80"/><stop offset="0.55" stop-color="#38bdf8"/><stop offset="1" stop-color="#6c8bff"/>
+  </linearGradient>
+  <linearGradient id="p9-pin" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#86efac"/><stop offset="1" stop-color="#16a34a"/>
+  </linearGradient>
+  <linearGradient id="p9-card" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0e1c33"/><stop offset="1" stop-color="#0a1528"/>
+  </linearGradient>
+  <clipPath id="p9-clip"><rect x="68" y="104" width="1064" height="616" rx="36"/></clipPath>
+</defs>
+
+<!-- 地图底板 -->
+<rect x="68" y="104" width="1064" height="616" rx="36" fill="url(#p9-map)" stroke="rgba(74,222,128,0.3)" stroke-width="1.8"/>
+<g clip-path="url(#p9-clip)">
+  <!-- 街区 -->
+  <polygon points="68,104 300,104 260,240 68,260" fill="#0e1f42"/>
+  <polygon points="330,104 600,104 560,210 310,230" fill="#0c1b3a"/>
+  <polygon points="640,104 900,104 930,200 650,220" fill="#0e1f42"/>
+  <polygon points="960,104 1132,104 1132,260 980,230" fill="#0c1b3a"/>
+  <polygon points="68,300 230,280 280,460 68,480" fill="#0c1b3a"/>
+  <polygon points="300,270 520,250 540,360 330,400" fill="#0e1f42"/>
+  <polygon points="600,250 780,240 800,340 620,360" fill="#0c1b3a"/>
+  <polygon points="840,260 1132,290 1132,420 880,400" fill="#0e1f42"/>
+  <polygon points="68,520 300,500 340,720 68,720" fill="#0e1f42"/>
+  <polygon points="380,550 560,520 620,720 400,720" fill="#0c1b3a"/>
+  <polygon points="780,470 1132,460 1132,600 820,560" fill="#0c1b3a"/>
+  <polygon points="860,620 1132,640 1132,720 880,720" fill="#0e1f42"/>
+  <!-- 公园与水系 -->
+  <polygon points="545,540 700,510 760,640 640,700 560,650" fill="#0c2c24" opacity="0.9"/>
+  <path d="M 700 720 C 760 640 860 650 920 600 S 1050 560 1132 570 L1132 720 Z" fill="#0e3054" opacity="0.75"/>
+  <path d="M 740 660 C 800 620 880 630 930 590 S 1050 550 1132 558" fill="none" stroke="#1d4a77" stroke-width="2" opacity="0.7"/>
+
+  <!-- 路网 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 68 420 C 260 380 420 400 620 330 S 900 260 1132 230" stroke="#2a3f70" stroke-width="18"/>
+    <path d="M 68 420 C 260 380 420 400 620 330 S 900 260 1132 230" stroke="#45609c" stroke-width="2" stroke-dasharray="14 16" opacity="0.6"/>
+    <path d="M 300 104 C 340 280 320 500 360 720" stroke="#263a66" stroke-width="15"/>
+    <path d="M 640 104 C 620 280 660 480 620 720" stroke="#24365f" stroke-width="13"/>
+    <path d="M 940 104 C 920 300 960 520 930 720" stroke="#263a66" stroke-width="15"/>
+    <path d="M 68 590 C 300 560 520 590 760 520 S 1000 500 1132 480" stroke="#1e2f55" stroke-width="8"/>
+    <path d="M 430 104 C 450 260 440 420 470 720" stroke="#1c2c50" stroke-width="6"/>
+    <path d="M 800 104 C 780 300 800 420 840 560 S 860 660 850 720" stroke="#1c2c50" stroke-width="6"/>
+    <path d="M 68 300 C 300 260 520 270 700 210 S 980 170 1132 160" stroke="#182848" stroke-width="5"/>
+    <path d="M 68 690 C 240 660 420 680 600 630 S 900 600 1132 620" stroke="#182848" stroke-width="5"/>
+  </g>
+
+  <!-- 路线 -->
+  <path d="M 246 628 C 300 590 300 520 380 500 C 450 482 450 430 520 410 S 610 330 700 330 C 770 330 810 342 850 332 S 892 328 908 326" fill="none" stroke="url(#p9-route)" stroke-width="26" stroke-linecap="round" opacity="0.22" filter="url(#p9-blur-s)"/>
+  <path d="M 246 628 C 300 590 300 520 380 500 C 450 482 450 430 520 410 S 610 330 700 330 C 770 330 810 342 850 332 S 892 328 908 326" fill="none" stroke="url(#p9-route)" stroke-width="11" stroke-linecap="round"/>
+  <path d="M 520 410 C 560 398 592 372 620 345" fill="none" stroke="#fbbf24" stroke-width="11" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- 起点 -->
+  <circle cx="246" cy="628" r="22" fill="rgba(74,222,128,0.2)" />
+  <circle cx="246" cy="628" r="15" fill="none" stroke="rgba(74,222,128,0.6)" stroke-width="2"/>
+  <circle cx="246" cy="628" r="9" fill="#f4f8ff" stroke="#16a34a" stroke-width="3"/>
+  <!-- 充电站 -->
+  <circle cx="700" cy="330" r="26" fill="#0a1730" stroke="#4ade80" stroke-width="2.4"/>
+  <path d="M 703 316 L 692 332 H 699 L 695 344 L 708 327 H 700 Z" fill="#86efac" />
+  <!-- 终点 -->
+  <path d="M 908 262 C 894 262 884 273 884 286 C 884 304 908 326 908 326 C 908 326 932 304 932 286 C 932 273 922 262 908 262 Z" fill="url(#p9-pin)" stroke="rgba(255,255,255,0.7)" stroke-width="2"/>
+  <circle cx="908" cy="286" r="8" fill="#f4f8ff" />
+
+  <!-- 转向卡 -->
+  <rect x="100" y="136" width="392" height="154" rx="28" fill="rgba(8,15,32,0.94)" stroke="rgba(74,222,128,0.45)" stroke-width="1.5"/>
+  <rect x="120" y="156" width="94" height="94" rx="22" fill="rgba(74,222,128,0.14)" stroke="rgba(74,222,128,0.4)" stroke-width="1.2"/>
+  <path d="M 150 222 V 196 Q 150 182 164 182 H 186" fill="none" stroke="#a7f3c4" stroke-width="8" stroke-linecap="round"/>
+  <path d="M 176 164 L 200 182 L 176 200 Z" fill="#a7f3c4"/>
+  <text x="236" y="198" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="40" font-weight="700" fill="#f4f9ff" text-anchor="start" letter-spacing="-0.5" opacity="1" >300 m</text>
+  <text x="236" y="230" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="17.5" font-weight="500" fill="#cfe4d7" text-anchor="start" letter-spacing="0" opacity="1" >右转进入 世纪大道</text>
+  <rect x="236" y="250" width="22" height="24" rx="7" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.14)"/><rect x="266" y="250" width="22" height="24" rx="7" fill="#4ade80" stroke="transparent"/><rect x="296" y="250" width="22" height="24" rx="7" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.14)"/>
+
+  <!-- ETA 卡 -->
+  <rect x="846" y="136" width="254" height="116" rx="26" fill="rgba(8,15,32,0.94)" stroke="rgba(255,255,255,0.14)" stroke-width="1.4"/>
+  <text x="872" y="180" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="36" font-weight="700" fill="#f4f9ff" text-anchor="start" letter-spacing="0" opacity="1" >18</text>
+  <text x="922" y="180" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="15" font-weight="500" fill="#a9b6d4" text-anchor="start" letter-spacing="0" opacity="1" >min</text>
+  <text x="872" y="206" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="12.5" font-weight="500" fill="#9fb2d6" text-anchor="start" letter-spacing="0" opacity="1" >9.2 km · 09:52 到达</text>
+  <circle cx="878" cy="230" r="4" fill="#4ade80" />
+  <text x="890" y="234" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="500" fill="#8fa6c8" text-anchor="start" letter-spacing="0.4" opacity="1" >最快路线 · 红绿灯 6</text>
+
+  <!-- 充电提示 -->
+  <rect x="711" y="351" width="122" height="30" rx="15" fill="rgba(8,15,32,0.92)" stroke="rgba(74,222,128,0.5)" stroke-width="1"/><text x="772" y="369.78" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="10.5" font-weight="600" fill="#a7f3c4" text-anchor="middle" letter-spacing="0.4" opacity="1" >充电 · 剩余 32%</text>
+
+  <!-- 底部信息 -->
+  <rect x="172" y="657" width="300" height="34" rx="17" fill="rgba(8,15,32,0.88)" stroke="rgba(255,255,255,0.14)" stroke-width="1"/><text x="322" y="678.14" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#d6e4f7" text-anchor="middle" letter-spacing="0.4" opacity="1" >Route · 2 个备选 · 充电 1 站</text>
+
+  <!-- 缩放控件 -->
+  <rect x="1066" y="392" width="38" height="100" rx="19" fill="rgba(8,15,32,0.9)" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+  <text x="1085" y="426" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="22" font-weight="500" fill="#dfe7fb" text-anchor="middle" letter-spacing="0" opacity="1" >+</text>
+  <line x1="1074" y1="442" x2="1096" y2="442" stroke="#2a3a5a" stroke-width="1" />
+  <text x="1085" y="472" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="22" font-weight="500" fill="#dfe7fb" text-anchor="middle" letter-spacing="0" opacity="1" >−</text>
+
+  <!-- 指南针 -->
+  <circle cx="1072" cy="648" r="34" fill="rgba(8,15,32,0.9)" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+  <path d="M 1072 624 L 1080 650 L 1072 644 L 1064 650 Z" fill="#4ade80" />
+  <text x="1072" y="672" font-family="Roboto, 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif" font-size="9.5" font-weight="700" fill="#9fb2d6" text-anchor="middle" letter-spacing="0" opacity="1" >N</text>
+</g>
+
+</svg>
